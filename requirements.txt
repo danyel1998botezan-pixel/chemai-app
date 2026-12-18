@@ -1,0 +1,5 @@
+streamlit
+streamlit-ketcher
+rdkit
+google-genai
+pillow
